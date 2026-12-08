@@ -1,0 +1,22 @@
+/* Readable focus and contrast overrides for the marketplace controls. */
+:root { --orange: #9f4623; }
+.cta { background: var(--orange); border-color: var(--orange); color: #fff; }
+.cart-button > b { background: #9f4623; color: #fff; }
+.eyebrow, .hero h1 em { color: var(--orange); }
+.price del { color: #52636f; }
+.nav { color: #f5fbff; }
+.nav-highlight { color: #7a6939 !important; }
+button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible { outline-color: #99721c; }
+.search { height: auto; min-height: 43px; overflow: visible; }
+.search select { border-right-color: #77848e; }
+.category-card { min-width: 24px; }
+.email-label { grid-column: 1 / -1; color: #fff; font-weight: 800; font-size: .85rem; }
+.signup form { display: grid; grid-template-columns: 1fr auto; }
+.signup input { min-height: 48px; }
+@media (max-width: 760px) {
+  html { scroll-padding-top: 150px; }
+  .main-bar { flex-wrap: wrap; padding-top: 10px; padding-bottom: 10px; }
+  .search { order: 2; flex: 1 0 100%; }
+  .nav { top: 105px; }
+  .signup form { display: flex; }
+}

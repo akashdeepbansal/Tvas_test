@@ -1,0 +1,3 @@
+button:focus-visible,a:focus-visible,input:focus-visible,.listbox:focus-visible{outline:3px solid #fff;outline-offset:3px;box-shadow:0 0 0 6px #173c38}
+.bag b{color:#0b2421}.menubar{overflow:visible;flex-wrap:wrap;white-space:normal}.option.active{box-shadow:inset 4px 0 0 #173c38}.option.selected{border-left:4px solid #173c38}
+@media(max-width:510px){.menubar{gap:0 17px;padding-top:2px;padding-bottom:2px}.menu{position:fixed;left:16px;right:16px;top:auto;min-width:0}.menu button{min-height:44px}}

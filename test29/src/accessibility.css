@@ -1,0 +1,9 @@
+/* Explicit high-contrast overrides for focus and compact metadata labels. */
+button:focus-visible,
+a:focus-visible {
+  outline-color: #2570b7;
+}
+
+.eyebrow {
+  color: #5e6a7b;
+}

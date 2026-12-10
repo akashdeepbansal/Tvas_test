@@ -1,0 +1,2 @@
+/* High-contrast focus indicator for controls over the dark seller header. */
+.topbar a:focus-visible,.topbar button:focus-visible,.selection-bar button:focus-visible{outline-color:#598dd8}
